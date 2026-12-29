@@ -1,19 +1,17 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { ENTREPRISE } from "@/data/entreprise";
 
 /* Conditions générales de vente.
 
    Rédigées à partir de la grille tarifaire réelle (59 / 179 / 259 €, acompte
    de 50 %, hébergement 6 mois pour toutes les formules) et du fonctionnement réel du
-   service. Les mentions entre crochets doivent être remplies dès l'obtention
-   du SIRET : sans elles, le document est incomplet au regard du code de la
-   consommation, et Stripe le vérifie avant d'activer les paiements réels.
+   service. L'identité de l'entreprise et le médiateur vivent dans
+   `src/data/entreprise.ts`, partagés avec les mentions légales.
 
    Le contenu est ici en français seulement, comme les mentions légales et la
    politique de confidentialité. Il est rangé dans un tableau de sections pour
    qu'une version anglaise puisse être ajoutée sans retoucher la mise en page. */
-
-const A_COMPLETER = "[à compléter]";
 
 type Bloc = { t?: string; p?: string[]; li?: string[] };
 type Section = { n: string; titre: string; blocs: Bloc[] };
@@ -25,7 +23,7 @@ const SECTIONS: Section[] = [
     blocs: [
       {
         p: [
-          `Le service QR Memories est édité par Haïdy Morin, entrepreneur individuel, immatriculée sous le numéro SIRET ${A_COMPLETER}, dont le siège est situé ${A_COMPLETER}.`,
+          `Le service QR Memories est édité par Haïdy Morin, entrepreneur individuel, immatriculée sous le numéro SIRET ${ENTREPRISE.siret} (RCS ${ENTREPRISE.rcs}), dont le siège est situé ${ENTREPRISE.siege}.`,
           "Contact : contact@qr-memories.fr. C'est l'adresse à laquelle toute question, réclamation ou demande d'annulation doit être adressée.",
           "Les présentes conditions régissent toute commande passée sur le site par un particulier agissant en dehors de son activité professionnelle. Elles sont acceptées au moment du paiement et prévalent sur tout autre document.",
         ],
@@ -195,7 +193,7 @@ const SECTIONS: Section[] = [
       {
         p: [
           "Toute réclamation doit être adressée à l'adresse de contact indiquée à l'article 01. Nous nous engageons à répondre sous 5 jours ouvrés.",
-          `En cas de désaccord persistant, le client peut recourir gratuitement au médiateur de la consommation dont nous relevons : ${A_COMPLETER}. Il peut également saisir la plateforme européenne de règlement en ligne des litiges.`,
+          `En cas de désaccord persistant, le client peut recourir gratuitement au médiateur de la consommation dont nous relevons : ${ENTREPRISE.mediateur}. Il peut également saisir la plateforme européenne de règlement en ligne des litiges.`,
           "Les présentes conditions sont soumises au droit français. À défaut d'accord amiable, le litige relève des juridictions compétentes dans les conditions prévues par le code de procédure civile.",
         ],
       },

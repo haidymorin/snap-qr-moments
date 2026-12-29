@@ -1,20 +1,17 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { ENTREPRISE } from "@/data/entreprise";
 
-/* Mentions légales. Les crochets sont à remplir dès l'obtention du SIRET :
-   sans identité complète et sans contact joignable, le site n'est pas
-   conforme au code de la consommation, et Stripe le vérifie avant
-   d'activer les paiements réels. */
-
-const A_COMPLETER = "[à compléter]";
+/* Mentions légales. L'identité de l'entreprise vit dans
+   `src/data/entreprise.ts`, partagée avec les CGV : c'est là qu'on la change. */
 
 const BLOCS: { t: string; p: string[] }[] = [
   {
     t: "Éditeur du site",
     p: [
       "QR Memories — Haïdy Morin, entrepreneur individuel.",
-      `Siège : ${A_COMPLETER}.`,
-      `SIRET : ${A_COMPLETER}. Code APE : ${A_COMPLETER}.`,
+      `Siège : ${ENTREPRISE.siege}.`,
+      `SIRET : ${ENTREPRISE.siret}. RCS : ${ENTREPRISE.rcs}.`,
       "TVA non applicable, article 293 B du code général des impôts.",
     ],
   },
