@@ -23,7 +23,7 @@ const SECTIONS: Section[] = [
     blocs: [
       {
         p: [
-          `Le service QR Memories est édité par Haïdy Morin, entrepreneur individuel, immatriculée sous le numéro SIRET ${ENTREPRISE.siret} (RCS ${ENTREPRISE.rcs}), dont le siège est situé ${ENTREPRISE.siege}.`,
+          `Le service QR Memories est édité par Haïdy Morin, entrepreneur individuel, immatriculée sous le numéro SIRET ${ENTREPRISE.siret} (RCS ${ENTREPRISE.rcs}), siège : ${ENTREPRISE.siege}.`,
           "Contact : contact@qr-memories.fr. C'est l'adresse à laquelle toute question, réclamation ou demande d'annulation doit être adressée.",
           "Les présentes conditions régissent toute commande passée sur le site par un particulier agissant en dehors de son activité professionnelle. Elles sont acceptées au moment du paiement et prévalent sur tout autre document.",
         ],
@@ -95,7 +95,7 @@ const SECTIONS: Section[] = [
     blocs: [
       {
         p: [
-          "La galerie reste en ligne six mois à compter de la date de l'événement, quelle que soit la formule. Cette durée est la même pour tous parce que nous préférons tenir un engagement court plutôt qu'en promettre un long dont nous ne pourrions pas répondre.",
+          "La galerie reste en ligne six mois à compter de la date de l'événement, quelle que soit la formule.",
           "Un rappel est envoyé au client 30 jours avant l'échéance. Passé ce terme, les photos, vidéos et messages sont supprimés définitivement de nos serveurs et de ceux de notre hébergeur. Cette suppression est irréversible.",
           "La galerie peut être prolongée d'une année pour 29 €, à tout moment tant que l'échéance n'est pas atteinte. Il appartient au client de télécharger ses fichiers avant le terme.",
         ],
@@ -193,7 +193,7 @@ const SECTIONS: Section[] = [
       {
         p: [
           "Toute réclamation doit être adressée à l'adresse de contact indiquée à l'article 01. Nous nous engageons à répondre sous 5 jours ouvrés.",
-          `En cas de désaccord persistant, le client peut recourir gratuitement au médiateur de la consommation dont nous relevons : ${ENTREPRISE.mediateur}. Il peut également saisir la plateforme européenne de règlement en ligne des litiges.`,
+          `En cas de désaccord persistant, le client peut recourir gratuitement au médiateur de la consommation dont nous relevons : ${ENTREPRISE.mediateur}.`,
           "Les présentes conditions sont soumises au droit français. À défaut d'accord amiable, le litige relève des juridictions compétentes dans les conditions prévues par le code de procédure civile.",
         ],
       },
@@ -219,7 +219,7 @@ const Terms = () => {
               si votre événement est reporté.
             </p>
             <p className="label-mono mt-6 text-muted-foreground">
-              Version du 1er septembre 2026
+              Version du 30 décembre 2026
             </p>
           </div>
         </section>

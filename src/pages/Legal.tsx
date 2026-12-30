@@ -9,7 +9,7 @@ const BLOCS: { t: string; p: string[] }[] = [
   {
     t: "Éditeur du site",
     p: [
-      "QR Memories — Haïdy Morin, entrepreneur individuel.",
+      "QR Memories, Haïdy Morin, entrepreneur individuel (EI).",
       `Siège : ${ENTREPRISE.siege}.`,
       `SIRET : ${ENTREPRISE.siret}. RCS : ${ENTREPRISE.rcs}.`,
       "TVA non applicable, article 293 B du code général des impôts.",
@@ -29,8 +29,8 @@ const BLOCS: { t: string; p: string[] }[] = [
   {
     t: "Hébergement",
     p: [
-      "Le site et l'application sont hébergés par Lovable Labs Incorporated.",
-      "Les données, les photos et les vidéos sont hébergées par Supabase, sur des serveurs situés dans l'Union européenne.",
+      "Le site est hébergé par Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 650 319 8930.",
+      "Les photos, les vidéos et les messages sont stockés par Cloudflare sous juridiction européenne. La base de données et les comptes sont hébergés par Supabase, dans l'Union européenne.",
     ],
   },
   {

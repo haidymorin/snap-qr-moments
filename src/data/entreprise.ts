@@ -12,9 +12,10 @@ const A_COMPLETER = "[à compléter]";
 export const ENTREPRISE = {
   siret: "130 335 409 00012",
   rcs: "Bobigny 130 335 409",
-  /* L'adresse est masquée dans les registres publics à la demande de la
-     dirigeante : ne pas la remplir sans son accord explicite. */
-  siege: A_COMPLETER,
+  /* La commune seule, exprès : l'adresse exacte est masquée dans les registres
+     publics. Provisoire, jusqu'à la domiciliation : c'est l'adresse complète
+     du domiciliataire qui viendra ici, jamais celle du domicile. */
+  siege: "93160 Noisy-le-Grand",
   /** Nom, adresse postale et site du médiateur, dès l'adhésion signée. */
   mediateur: A_COMPLETER,
 };
